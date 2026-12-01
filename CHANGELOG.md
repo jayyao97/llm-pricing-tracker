@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01
+
+- Google Gemini 4 Carbon and Gemini 4 Argon introductory pricing ended on November 30. Standard input, cached-input, and output prices doubled to 4.00, 0.20, and 20.00 USD per 1M tokens, respectively.
+
 ## 2026-11-25
 
 - Added Gemini 4 Carbon to Non-China-Big and replaced Gemini 4 Argon with Gemini 4 Neon in Non-China-Daily. All tracked models and prices are carried forward.
