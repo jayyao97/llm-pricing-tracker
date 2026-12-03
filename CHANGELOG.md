@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03
+
+- Replaced Zhipu GLM-5.3 in the curated flagship slot with GLM-5.4 after its pay-as-you-go API launch. GLM-5.4 adds image, video, and PDF input with a 1M-token context. Input/cache-hit/output rates are 8/2/28 CNY per 1M tokens, with cache storage temporarily free.
+
 ## 2026-12-01
 
 - Google Gemini 4 Carbon and Gemini 4 Argon introductory pricing ended on November 30. Standard input, cached-input, and output prices doubled to 4.00, 0.20, and 20.00 USD per 1M tokens, respectively.
