@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04
+
+- Replaced MiniMax M3 in the curated flagship slot with MiniMax M4. Standard input, cached-input, and output prices are 0.80, 0.05, and 3.10 USD per 1M tokens. MiniMax M3 remains available as a legacy model.
+
 ## 2026-12-03
 
 - Replaced Zhipu GLM-5.3 in the curated flagship slot with GLM-5.4 after its pay-as-you-go API launch. GLM-5.4 adds image, video, and PDF input with a 1M-token context. Input/cache-hit/output rates are 8/2/28 CNY per 1M tokens, with cache storage temporarily free.
