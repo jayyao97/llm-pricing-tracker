@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06
+
+- Data correction. Added the three Doubao Seed 2.0 Mini audio input and cache-hit tiers, and recorded temporarily free GLM-5V-Turbo cache storage.
+- Data correction. Added Singapore International explicit cache creation, explicit read and implicit hit rates for Qwen3.7 Plus and Qwen3.8 Flash, including both discounted Plus context tiers.
+- Data correction. Updated Doubao Evolving and 2.1 Pro context windows and recorded documented audio, visual or PDF inputs for the affected Doubao, GPT, DeepSeek, GLM, Qwen, MiMo and Muse models. Muse Spark 1.3 accepts audio with reduced response quality.
+
 ## 2026-12-04
 
 - Replaced MiniMax M3 in the curated flagship slot with MiniMax M4. Standard input, cached-input, and output prices are 0.80, 0.05, and 3.10 USD per 1M tokens. MiniMax M3 remains available as a legacy model.
