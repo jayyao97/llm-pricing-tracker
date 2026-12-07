@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07
+
+- Data correction. Added direct PDF input for GLM-5V-Turbo. The official chat completions example passes a PDF URL to the model.
+
 ## 2026-12-06
 
 - Data correction. Added the three Doubao Seed 2.0 Mini audio input and cache-hit tiers, and recorded temporarily free GLM-5V-Turbo cache storage.
