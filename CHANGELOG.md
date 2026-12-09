@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09
+
+- Replaced Muse Ember 1.0 with Muse Ember 1.1 in the efficient execution tier. Standard input, cached input and output are free through December 15 at 11:59 p.m. Pacific time. Afterward the respective rates are 0.07, 0.002 and 0.35 USD per 1M tokens at all context lengths. Ember 1.0 remains available.
+- Data correction. Removed direct PDF input from Kimi K2.6. Its chat request schema accepts text, image and video content. The Files API extracts PDF text for use in messages.
+
 ## 2026-12-07
 
 - Data correction. Added direct PDF input for GLM-5V-Turbo. The official chat completions example passes a PDF URL to the model.
