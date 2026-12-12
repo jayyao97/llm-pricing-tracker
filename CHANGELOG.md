@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12
+
+- Replaced GPT-6.2 Astra with GPT-6.3 Astra in the flagship comparison group. Its 1.05M context window, standard text prices and both cache-write tiers carry over. Direct audio input uses 1,200 billed tokens per minute, at short-context rates of 8 USD per million for input and 0.40 USD per million for cached input.
+
 ## 2026-12-09
 
 - Replaced Muse Ember 1.0 with Muse Ember 1.1 in the efficient execution tier. Standard input, cached input and output are free through December 15 at 11:59 p.m. Pacific time. Afterward the respective rates are 0.07, 0.002 and 0.35 USD per 1M tokens at all context lengths. Ember 1.0 remains available.
