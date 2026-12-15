@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15
+
+- Removed Gemini 4 Argon as a separate model. Google now routes `gemini-4-argon` requests to `gemini-4-carbon` at Carbon rates. Standard input, cached input and output remain 4.00, 0.20 and 20.00 USD per 1M tokens.
+
 ## 2026-12-12
 
 - Replaced GPT-6.2 Astra with GPT-6.3 Astra in the flagship comparison group. Its 1.05M context window, standard text prices and both cache-write tiers carry over. Direct audio input uses 1,200 billed tokens per minute, at short-context rates of 8 USD per million for input and 0.40 USD per million for cached input.
