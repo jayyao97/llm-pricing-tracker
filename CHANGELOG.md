@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16
+
+- Doubao Seed Evolving now accepts audio. Standard non-audio input fell from 6 to 3 CNY per 1M tokens, cached input from 1.20 to 0.15, and output from 30 to 15. Audio input costs 45 CNY per 1M tokens, or 2.25 on a cache hit. Cache storage remains 0.017 CNY per 1M tokens per hour.
+- Replaced Doubao Seed 2.1 Turbo with 2.2 Turbo (`doubao-seed-2-2-turbo-261215`) in the tracked lineup. The context window grows from 256K to 1M tokens. The new model supports audio and uses the same standard rates as Evolving. Version 2.1 Turbo remains available.
+
 ## 2026-12-15
 
 - Removed Gemini 4 Argon as a separate model. Google now routes `gemini-4-argon` requests to `gemini-4-carbon` at Carbon rates. Standard input, cached input and output remain 4.00, 0.20 and 20.00 USD per 1M tokens.
