@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17
+
+- Meta's free period for Muse Ember 1.1 ended on December 15 at 11:59 p.m. Pacific time. Standard input now costs 0.07 USD per 1M tokens, cached input costs 0.002 USD and output costs 0.35 USD at all context lengths.
+
 ## 2026-12-16
 
 - Doubao Seed Evolving now accepts audio. Standard non-audio input fell from 6 to 3 CNY per 1M tokens, cached input from 1.20 to 0.15, and output from 30 to 15. Audio input costs 45 CNY per 1M tokens, or 2.25 on a cache hit. Cache storage remains 0.017 CNY per 1M tokens per hour.
