@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-18
+
+- Data correction. Added missing GPT-6.3 Astra audio prices per million billed tokens. Above 272,000 input tokens, audio input costs 16 USD and cached audio input costs 0.80 USD. Audio cache writes for 30 minutes and 12 hours cost 10 and 20 USD in short contexts, or 20 and 40 USD in long contexts. The rates are unchanged.
+
 ## 2026-12-17
 
 - Meta's free period for Muse Ember 1.1 ended on December 15 at 11:59 p.m. Pacific time. Standard input now costs 0.07 USD per 1M tokens, cached input costs 0.002 USD and output costs 0.35 USD at all context lengths.
