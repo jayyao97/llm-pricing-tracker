@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-19
+
+- Replaced Gemini 4 Hydrogen with Gemini Helium (`gemini-helium`) in the efficient tier after its December 18 release. Hydrogen remains available. Standard prices per million tokens remain 1.50 USD for input, 0.075 USD for cached input and 7.50 USD for output.
+- Data correction. Recorded minimum cache sizes of 1,024 visible prefix tokens for GPT, 512 prompt tokens for Claude and 1,024 tokens for Qwen. Gemini implicit caching requires at least 4,096 input tokens and has no write surcharge or storage fee.
+- Data correction. Kimi K3.1 Pro bills partial cache blocks at the regular input rate. Hits refresh the selected cache lifetime without a new write charge.
+- Data correction. Distinguished free implicit storage from explicit storage for the five tracked Doubao Seed models. Ark charges 0.017 CNY per million explicitly cached tokens for each clock hour touched, including partial hours.
+
 ## 2026-12-18
 
 - Data correction. Added missing GPT-6.3 Astra audio prices per million billed tokens. Above 272,000 input tokens, audio input costs 16 USD and cached audio input costs 0.80 USD. Audio cache writes for 30 minutes and 12 hours cost 10 and 20 USD in short contexts, or 20 and 40 USD in long contexts. The rates are unchanged.
