@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-20
+
+- Google now lists Gemini Carbon and Gemini Neon without the “4” in their display names. Their API IDs, comparison groups and rates are unchanged.
+- Data correction. The Responses API bills top-level instructions at uncached rates on GPT-6.3 Astra and GPT-6.2 Sol. Across the tracked GPT models, overlapping writes use the longest selected lifetime per token. Upgrading a 30-minute entry costs a full 12-hour write.
+- Data correction. Clarified mixed-duration cache billing for Claude and Qwen, and the lifetime set by the first Kimi K3.1 Pro write. Doubao Seed explicit storage defaults to 72 hours, with a seven-day maximum and no extension on hits.
+- Data correction. Gemini Helium processes PDF page images by default and charges for extracted text tokens when requested.
+
 ## 2026-12-19
 
 - Replaced Gemini 4 Hydrogen with Gemini Helium (`gemini-helium`) in the efficient tier after its December 18 release. Hydrogen remains available. Standard prices per million tokens remain 1.50 USD for input, 0.075 USD for cached input and 7.50 USD for output.
