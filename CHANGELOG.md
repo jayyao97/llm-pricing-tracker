@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21
+
+- Data correction. Documented how PDF text and page images count toward input for GPT, Claude and Muse. Gemini Carbon and Neon include embedded text at no extra cost with default PDF processing. Explicitly requesting `page_text` incurs text token charges.
+- Data correction. DeepSeek Flash charges 0.225 USD per 1,000 successfully parsed PDF pages at upload, then bills input tokens on each reference. Grok 4.7 attachment searches cost 5 USD per 1,000 tool calls in addition to model tokens. No model rates changed.
+
 ## 2026-12-20
 
 - Google now lists Gemini Carbon and Gemini Neon without the “4” in their display names. Their API IDs, comparison groups and rates are unchanged.
