@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22
+
+- Replaced Opus 5.5 and Sonnet 5.5 with Opus 5.6 (`claude-opus-5-6`) and Sonnet 5.6 (`claude-sonnet-5-6`) after their December 21 release. Both retain the 1M-token window and the same standard and cache rates. Opus stays in Non-China-Daily. Sonnet remains outside the presets.
+
 ## 2026-12-21
 
 - Data correction. Documented how PDF text and page images count toward input for GPT, Claude and Muse. Gemini Carbon and Neon include embedded text at no extra cost with default PDF processing. Explicitly requesting `page_text` incurs text token charges.
