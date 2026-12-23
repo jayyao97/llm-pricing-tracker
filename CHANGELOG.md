@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23
+
+- Data correction. DeepSeek V4.1 Flash and V4 Pro apply the cache hit rate only when the request matches a complete stored prefix unit. Unmatched input tokens are billed at the cache miss rate.
+- Data correction. Disabling explicit cache writes on Doubao Seed still allows reads and leaves existing storage charges in place. Deletion stops charges from the next clock hour. Rebuilding a conversation after deleting an intermediate turn incurs standard input and new storage charges.
+- Data correction. Kimi file extraction and storage are temporarily free. Extracted text sent to K3.1 Pro, K2.7 Code or K2.6 counts as input. Non-streaming requests that time out after 900 seconds are still billed for actual usage. No model rates changed.
+
 ## 2026-12-22
 
 - Replaced Opus 5.5 and Sonnet 5.5 with Opus 5.6 (`claude-opus-5-6`) and Sonnet 5.6 (`claude-sonnet-5-6`) after their December 21 release. Both retain the 1M-token window and the same standard and cache rates. Opus stays in Non-China-Daily. Sonnet remains outside the presets.
