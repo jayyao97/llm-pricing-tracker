@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24
+
+- Data correction. Gemini Carbon and Neon bill both rendered PDF pages and extracted text when processing options are omitted. Helium defaults to page images only. Documented the approximate image token counts by resolution for all three models.
+- Data correction. Cached input counts toward the per-request pricing thresholds for GPT (272,000 tokens), Haiku 5.5 (100,000) and Qwen3.7 Plus (256,000). Haiku includes cache writes as well as reads.
+- Data correction. Documented cache lookup limits for GPT, Claude and Qwen, how Qwen bills extensions of cached prefixes and when Qwen4 Max renews a moved breakpoint. Model IDs and unit prices are unchanged.
+
 ## 2026-12-23
 
 - Data correction. DeepSeek V4.1 Flash and V4 Pro apply the cache hit rate only when the request matches a complete stored prefix unit. Unmatched input tokens are billed at the cache miss rate.
