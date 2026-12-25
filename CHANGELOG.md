@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25
+
+- Data correction. Documented reasoning token billing for GPT, Muse, Claude, Qwen, Grok 4.7, DeepSeek and Kimi K3.1 Pro. Claude charges for full thinking, generates the summary for free and counts retained thinking at full length on later turns.
+- Data correction. Doubao Seed Evolving, 2.2 Turbo, 2.1 Pro and 2.1 Lite bill the original thinking tokens when returning a summary.
+- Data correction. DeepSeek includes safety review tokens in billed output. If the review rejects input with HTTP 400, that input costs the cache hit rate. Unit prices and the model lineup are unchanged.
+
 ## 2026-12-24
 
 - Data correction. Gemini Carbon and Neon bill both rendered PDF pages and extracted text when processing options are omitted. Helium defaults to page images only. Documented the approximate image token counts by resolution for all three models.
