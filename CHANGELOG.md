@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26
+
+- Data correction. The Responses API includes reasoning tokens in output usage for MiMo V2.6 Pro, MiMo V2.6 Flash and LongCat-2.5. The LongCat output limit covers both reasoning and the answer.
+- Data correction. Kimi K3.1 Pro always uses Preserved Thinking. Reasoning sent back on later turns counts toward context and billable input.
+- Data correction. GLM-5.4, GLM-5.3-Flash and GLM-5V-Turbo bill input and generated output when clients cancel or disconnect during Chat Completions. Streaming requests bill all input with normal cache discounts. Unit prices and the model lineup are unchanged.
+
 ## 2026-12-25
 
 - Data correction. Documented reasoning token billing for GPT, Muse, Claude, Qwen, Grok 4.7, DeepSeek and Kimi K3.1 Pro. Claude charges for full thinking, generates the summary for free and counts retained thinking at full length on later turns.
