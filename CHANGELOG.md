@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-27
+
+- Data correction. Grok 4.7 counts cached input toward the long-context threshold and bills reasoning at the full output rate for the applicable tier.
+- Data correction. Gemini Carbon, Neon and Helium bill internal tool instructions and function declarations when grounding is enabled. DeepSeek V4.1 Flash bills tokens from built-in web search and page fetch results without a separate call fee.
+- Data correction. GLM-5.4, GLM-5.3-Flash and GLM-5V-Turbo count search results as input and reasoning as output. Documented automatic cache hits and charges for usage incurred before a client disconnects or cancels a request.
+- Data correction. MiniMax M4 and M3.1 Flash report new and cached input differently across APIs. Kimi K3.1 Pro shares cached prefixes within an organization and bills prior reasoning sent back on later turns as input.
+- Data correction. MiMo V2.6 Pro, MiMo V2.6 Flash and LongCat-2.5 include reasoning in Responses API output usage. Unit prices and the model lineup are unchanged.
+
 ## 2026-12-25
 
 - Data correction. Documented reasoning token billing for GPT, Muse, Claude, Qwen, Grok 4.7, DeepSeek and Kimi K3.1 Pro. Claude charges for full thinking, generates the summary for free and counts retained thinking at full length on later turns.
