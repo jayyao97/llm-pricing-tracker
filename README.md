@@ -2,6 +2,8 @@
 
 A static LLM API pricing tracker. The page reads from `data/prices.json`, displays date-versioned prices, and supports search, provider filtering, and selected model comparison.
 
+See [Billing notes](docs/billing-notes.md) for how to count cache hits, reasoning tokens and partial responses when estimating a bill.
+
 ## Directory
 
 ```text
@@ -22,6 +24,7 @@ A static LLM API pricing tracker. The page reads from `data/prices.json`, displa
 │   └── providers/
 ├── docs/
 │   ├── assets.md
+│   ├── billing-notes.md
 │   └── data-schema.md
 ├── CHANGELOG.md
 ├── _headers
