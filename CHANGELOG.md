@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29
+
+- Added [Kimi K3.2 Flash](https://platform.kimi.ai/docs/pricing/chat) to the China-lite comparison group alongside K3.1 Pro in China-Big. Across the full 1,048,576-token context, prices per million tokens are $0.30 for input, $1.20 for output and $0.006 for cached input. Cache writes cost $0.30 for 5 minutes or $0.60 for 1 hour.
+
 ## 2026-12-26
 
 - Data correction. The Responses API includes reasoning tokens in output usage for MiMo V2.6 Pro, MiMo V2.6 Flash and LongCat-2.5. The LongCat output limit covers both reasoning and the answer.
